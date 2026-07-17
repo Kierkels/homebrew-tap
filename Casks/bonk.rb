@@ -1,6 +1,6 @@
 cask "bonk" do
-  version "1.17"
-  sha256 "c774fcdb77063455d6bd83da64258cbd4316f1182dbe8942885d12587dcb17d4"
+  version "1.18"
+  sha256 "e74bdd17b2969993d0041bf3e389fe7e13b6b6c44f8d7f37b520d3982df55b99"
 
   url "https://github.com/Kierkels/bonk/releases/download/v#{version}/Bonk-#{version}.dmg"
   name "Bonk"
